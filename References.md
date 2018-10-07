@@ -22,4 +22,5 @@
   - Baidu Research - Wei Ping, Kainan Peng, Andrew Gibiansky, Sercan O. Arık, Ajay Kannan, Sharan Narang
   - OpenAI - Jonathan Raiman
   - University of California, Berkeley - John Miller
+  - 22 Feb 2018
   - https://arxiv.org/pdf/1710.07654.pdf
