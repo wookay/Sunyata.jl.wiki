@@ -1,3 +1,4 @@
+* LipNet
 ```
 LipNet/
   - https://github.com/rizkiarm/LipNet
@@ -13,4 +14,13 @@ lips-reading/
 
 lip-reading-deeplearning/
  - https://github.com/astorfi/lip-reading-deeplearning
+```
+
+* datasets, aligner
+```
+* GRID audiovisual sentence corpus
+  - http://spandh.dcs.shef.ac.uk/gridcorpus/
+
+* gentle forced aligner
+  - https://github.com/lowerquality/gentle
 ```
