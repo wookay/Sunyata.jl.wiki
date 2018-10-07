@@ -17,3 +17,9 @@
   - Jonathan Shen, Ruoming Pang, Ron J. Weiss, Mike Schuster, Navdeep Jaitly, Zongheng Yang, Zhifeng Chen, Yu Zhang, Yuxuan Wang, RJ Skerry-Ryan, Rif A. Saurous, Yannis Agiomyrgiannakis, Yonghui Wu
   - 16 Feb 2018
   - https://arxiv.org/pdf/1712.05884.pdf
+
+* DEEP VOICE 3: SCALING TEXT-TO-SPEECH WITH CONVOLUTIONAL SEQUENCE LEARNING
+  - Baidu Research - Wei Ping, Kainan Peng, Andrew Gibiansky, Sercan O. Arık, Ajay Kannan, Sharan Narang
+  - OpenAI - Jonathan Raiman
+  - University of California, Berkeley - John Miller
+  - https://arxiv.org/pdf/1710.07654.pdf
